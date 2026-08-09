@@ -37,6 +37,7 @@ import io.legado.app.ui.main.Launcher3
 import io.legado.app.ui.main.Launcher4
 import io.legado.app.ui.main.Launcher5
 import io.legado.app.ui.main.Launcher6
+import io.legado.app.ui.main.Launcher7
 import io.legado.app.ui.main.LauncherW
 import io.legado.app.ui.theme.LegadoTheme
 import io.legado.app.ui.widget.components.modalBottomSheet.AppModalBottomSheet
@@ -190,6 +191,12 @@ object LauncherIcons {
             label = "icon6",
             resId = R.mipmap.launcher6,
             component = ComponentName(appCtx, Launcher6::class.java)
+        ),
+        LauncherIconItem(
+            value = "launcher7",
+            label = "icon7",
+            resId = R.mipmap.launcher7,
+            component = ComponentName(appCtx, Launcher7::class.java)
         ),
     )
 

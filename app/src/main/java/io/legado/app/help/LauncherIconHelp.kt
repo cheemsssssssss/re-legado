@@ -9,6 +9,7 @@ import io.legado.app.ui.main.Launcher3
 import io.legado.app.ui.main.Launcher4
 import io.legado.app.ui.main.Launcher5
 import io.legado.app.ui.main.Launcher6
+import io.legado.app.ui.main.Launcher7
 import io.legado.app.ui.main.LauncherW
 import io.legado.app.ui.main.MainActivity
 import splitties.init.appCtx
@@ -27,7 +28,8 @@ object LauncherIconHelp {
         ComponentName(appCtx, Launcher3::class.java.name),
         ComponentName(appCtx, Launcher4::class.java.name),
         ComponentName(appCtx, Launcher5::class.java.name),
-        ComponentName(appCtx, Launcher6::class.java.name)
+        ComponentName(appCtx, Launcher6::class.java.name),
+        ComponentName(appCtx, Launcher7::class.java.name)
     )
 
     fun changeIcon(icon: String?) {

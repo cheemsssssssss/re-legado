@@ -170,6 +170,23 @@
                 android:name="com.samsung.android.support.REMOTE_ACTION"
                 android:resource="@xml/spen_remote_actions" />
         </activity>
+        <!-- 图标7 -->
+        <activity
+            android:name=".ui.main.Launcher7"
+            android:enabled="false"
+            android:configChanges="locale|layoutDirection|uiMode|screenLayout"
+            android:exported="true"
+            android:icon="@mipmap/launcher7">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <action android:name="com.samsung.android.support.REMOTE_ACTION" />
+            </intent-filter>
+
+            <meta-data
+                android:name="com.samsung.android.support.REMOTE_ACTION"
+                android:resource="@xml/spen_remote_actions" />
+        </activity>
         <!-- 主界面 -->
         <activity
             android:name=".ui.main.MainActivity"
